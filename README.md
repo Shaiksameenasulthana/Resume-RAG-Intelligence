@@ -1,4 +1,4 @@
-# 🤖 Resume AI Assistant
+# 🤖 Resume-RAG-Intelligence
 
 An AI-powered resume screening and analysis web application built with
 **Python, Flask, LlamaIndex, and OpenAI**.
