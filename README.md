@@ -1,9 +1,9 @@
-# 🤖 Resume AI Assistant
+# 🤖 Resume RAG Intelligence
 
 An AI-powered resume screening and analysis web application built with
 **Python, Flask, LlamaIndex, and OpenAI**.
 
-Resume AI Assistant allows users to upload multiple resumes, ask
+Resume RAG Intelligence allows users to upload multiple resumes, ask
 questions in natural language, and receive AI-generated insights about
 candidate skills, education, experience, and suitability for different
 job roles.
@@ -153,7 +153,7 @@ The application follows a Retrieval-Augmented Generation (RAG) workflow.
 ## 📁 Repository Structure
 
 ``` text
-Resume-AI-Assistant/
+Resume-RAG-Intelligence/
 |
 |-- app.py
 |-- Resume_filtering_Llama_index.py
@@ -183,9 +183,9 @@ Resume-AI-Assistant/
 
 ### Main files
 
-  -----------------------------------------------------------------------
+  ----------------------------------------------------------------------
   File                                Description
-  ----------------------------------- -----------------------------------
+  ----------------------------------- ----------------------------------
   `app.py`                            Main Flask web application
 
   `resume_ai/engine.py`               Resume indexing, refreshing, and
@@ -209,7 +209,7 @@ Resume-AI-Assistant/
   `requirements.txt`                  Python dependencies
 
   `.env.example`                      Environment variable template
-  -----------------------------------------------------------------------
+  ----------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
@@ -245,9 +245,9 @@ Before running the application, make sure you have:
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/Shaiksameenasulthana/Resume-AI-Assistant.git
+git clone https://github.com/Shaiksameenasulthana/Resume-RAG-Intelligence.git
 
-cd Resume-AI-Assistant
+cd Resume-RAG-Intelligence
 ```
 
 ### 2. Create a virtual environment
